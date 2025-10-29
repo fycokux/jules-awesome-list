@@ -137,6 +137,38 @@
 
 
 
+## Google Cloud
+
+- `// Create a starter Python script for a Google Cloud Function that triggers on a new file upload to a Cloud Storage bucket.`
+  <sub>Serverless and event-driven architectures on GCP.</sub>
+
+- `// Generate the Terraform configuration to deploy a containerized application to Google Cloud Run.`
+  <sub>Infrastructure-as-code for serverless containers.</sub>
+
+- `// Write a SQL query for BigQuery to find the top 10 most active users from my event logs table.`
+  <sub>Data analytics and warehousing with BigQuery.</sub>
+
+- `// Help me set up the authentication boilerplate to use Google Cloud APIs from a Node.js application.`
+  <sub>Authentication and client library setup for GCP services.</sub>
+
+
+
+## Gemini AI
+
+- `// Write a Python function to call the Gemini 1.5 Pro model with a given text prompt and return the generated content.`
+  <sub>Core function for interacting with the Gemini API.</sub>
+
+- `// Show me how to use the Gemini API to analyze an image from a URL and provide a description.`
+  <sub>Multimodal capabilities of the Gemini models.</sub>
+
+- `// Generate a few-shot prompt for Gemini to classify customer feedback into 'Positive', 'Negative', or 'Neutral' categories.`
+  <sub>Text classification and sentiment analysis tasks.</sub>
+
+- `// Refactor this code to handle potential errors from the Gemini API, such as rate limits or content filtering.`
+  <sub>Robust error handling for production applications.</sub>
+
+
+
 ## AI-Native Tasks
 
 - `// Analyze this repo and generate 3 feature ideas`
@@ -159,6 +191,9 @@
 
 - `// Refactor this Python function to be more amenable to parallel processing (e.g., using multiprocessing or threading)...`
   <sub>For optimizing performance in computationally intensive Python applications.</sub>
+
+- `// Create a full-stack workflow: write a Python Cloud Function that uses the Gemini API to summarize text, and then write the JavaScript code to call that function from a web frontend.`
+  <sub>End-to-end development, from backend to frontend.</sub>
 
 
 
